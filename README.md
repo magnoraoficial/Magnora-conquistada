@@ -1,2 +1,2 @@
-# Magnora-conquistada
+# Magnora-conequitada
 Aplicativo MAGNORA CONECTA 
